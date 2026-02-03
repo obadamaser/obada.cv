@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obada Naser</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: 16px;
+      padding: 24px 28px;
+      max-width: 420px;
+      width: 90%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: normal;
+      opacity: 0.9;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+      text-align: right;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      padding-right: 8px;
+      border-right: 3px solid #00e5ff;
+    }
+
+    button {
+      background: #00e5ff;
+      color: #003344;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+
+    .footer {
+      margin-top: 16px;
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Obada Naser</h1>
+    <h2>مطور مهتم بالتقنية والتعلم المستمر</h2>
+
+    <ul>
+      <li>مهتم ببرمجة الويب وتصميم الواجهات</li>
+      <li>أحب تجربة أشياء جديدة وتعلم مهارات مختلفة</li>
+      <li>أسعى لتطوير نفسي وبناء مشاريع بسيطة ومفيدة</li>
+    </ul>
+
+    <button onclick="changeText()">اضغط لمعرفة المزيد</button>
+
+    <div class="footer" id="footerText">
+      يمكنك تعديل كل النصوص لاحقًا كما تريد
+    </div>
+  </div>
+
+  <script>
+    function changeText() {
+      const footer = document.getElementById('footerText');
+      footer.textContent = 'هذا مجرد مثال — عدّل السيرة الذاتية وأضف معلوماتك الحقيقية';
+    }
+  </script>
+</body>
+</html>
